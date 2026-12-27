@@ -1,2 +1,2 @@
 This is only for version 4.6 of Minecraft PSP made by RegenStudio
-<img width="2250" height="3230" alt="Preview" src="https://github.com/user-attachments/assets/7d3c613a-223e-43d6-8ee4-5e39a543208a" />
+<img width="2049" height="1894" alt="Preview" src="https://github.com/user-attachments/assets/e1c79a6e-906b-4bcf-9915-7a5361414676" />
